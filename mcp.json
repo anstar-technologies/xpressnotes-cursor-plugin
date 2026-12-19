@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "xpressnotes": {
+      "url": "https://api.xpressnotes.com/mcp"
+    }
+  }
+}
