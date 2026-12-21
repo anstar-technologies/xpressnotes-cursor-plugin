@@ -46,3 +46,7 @@ Reading works on every XpressNotes plan. Editing is available on plans that incl
 ## License
 
 [MIT](LICENSE). This covers the plugin files in this repository. The XpressNotes service is covered by its own terms.
+
+## Claude
+
+The Claude version of this plugin is in [`claude-plugin/`](claude-plugin/).
