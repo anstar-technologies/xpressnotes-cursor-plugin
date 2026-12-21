@@ -9,7 +9,16 @@
     "url": "https://xpressnotes.com"
   },
   "homepage": "https://xpressnotes.com",
+  "privacyPolicyUrl": "https://xpressnotes.com/privacy",
   "repository": "https://github.com/anstar-technologies/xpressnotes-cursor-plugin",
   "license": "MIT",
-  "keywords": ["notes", "to-do", "checklist", "diary", "notebook", "productivity"]
+  "keywords": [
+    "notes",
+    "to-do",
+    "checklist",
+    "diary",
+    "notebook",
+    "productivity"
+  ],
+  "icon": ".claude-plugin/icon.png"
 }
