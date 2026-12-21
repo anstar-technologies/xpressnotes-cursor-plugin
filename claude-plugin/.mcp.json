@@ -1,8 +1,0 @@
-{
-  "mcpServers": {
-    "xpressnotes": {
-      "type": "http",
-      "url": "https://api.xpressnotes.com/mcp"
-    }
-  }
-}

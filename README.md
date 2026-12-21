@@ -49,4 +49,4 @@ Reading works on every XpressNotes plan. Editing is available on plans that incl
 
 ## Claude
 
-The Claude version of this plugin is in [`claude-plugin/`](claude-plugin/).
+The Claude version of this plugin is at [anstar-technologies/xpressnotes-claude-plugin](https://github.com/anstar-technologies/xpressnotes-claude-plugin).
